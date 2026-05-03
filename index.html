@@ -1,0 +1,220 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"/>
+<link rel='shortcut icon' type="image/png" href="img/favicon.png?v=1.1"/>
+
+
+<title>Home - Playem.io</title>
+<meta charset="UTF-8">
+<meta property="og:title" content="Home - Playem.io"/>
+<meta name="description" content="Play best .IO Games on Playem.io! Fighting games, racing games, social and role playing games! Have fun, meet new friends!">
+<meta property="og:description" content="Play best .IO Games on Playem.io! Fighting games, racing games, social and role playing games! Have fun, meet new friends!"/>
+<meta property="og:url" content="http://playem.io"/>
+<link rel="canonical" href="http://playem.io"/>
+<meta property="og:image" content="http://playem.io/img/playembanner.png"/>
+<meta name="google-site-verification" content="Q4sOG6YSIKdcI91mQgCj7mTWgdJoVeCmLQYgEOEH44M" />
+
+
+<style>
+body{
+	background-image:url(img/bg.png?v=2.12); 
+	background-color:#3D4D25;
+	font-family: sans-serif;
+	color:#FFF;
+	
+	background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}
+.Gamebutton{
+	padding: 5px;
+}
+
+.button {
+    background-color: #007396;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.button:hover {background-color: #006382;}
+
+.button1 {font-size: 10px;}
+.button2 {font-size: 12px;}
+.button3 {font-size: 16px;}
+.button4 {font-size: 20px;}
+.button5 {font-size: 24px;}
+
+.thumbDiv {display:inline-block; background-color: #1E1E1E; color: #FFF;cursor:pointer; margin:5;position:relative;}
+.thumbDiv:hover {background-color: #004A7F}
+
+.onlineDisplay {
+	position:absolute; top: 10px; left: 10px; background-color:#54932A; width: 90px; padding: 4px 0; border-radius: 10px; font-size:14px;
+}
+.thumbDiv:hover .onlineDisplay {
+    background-color: #62AA31;
+}
+
+a:link, a:visited {
+	color:#FFF;
+	text-decoration:none;
+}
+a:link:hover, a:visited:hover {
+	text-decoration:underline;
+}
+</style>
+</head>
+<body>
+<div>
+	<center>
+		<h1><img src="img/logo.png" alt="Playem.io" /></h1>
+
+	</center>
+</div>
+
+<div>
+	<center>
+		<div style="width: 80%; overflow-y: auto">
+			<script>
+				var openGame = function(link){
+					if (link === 'snipeyio'){
+						link = 'https://na-2.snipey.io/?room=43172125198756';
+					}
+					
+					if (link === 'swordzio'){
+						if (Math.random() > 0.5)
+							link = 'https://na-3.swordz.io';
+						else
+							link = 'https://eu-3.swordz.io';
+					}
+					
+					if (/ref=new/.test(window.location.href))
+						link +="?ref=new"
+					
+					window.open(link,'_blank','width='+screen.width+',height='+screen.height);
+				}
+			</script>
+			
+			<p><a href="https://forms.gle/FdrCQZUTE78t7cht8" target="_blank" style="text-decoration:underline">How to improve the games?</a></p>
+			
+			<div class="thumbDiv">
+				<img style="cursor: pointer" onclick="openGame('swordzio');" class="Gamebutton" src="img/swordzio.png?v=1.2" width="210" height="126" />
+				<div style="margin: 5px">Swordz.io</div>
+			</div>
+			<div class="thumbDiv">
+				<img style="cursor: pointer" onclick="openGame('https://na-3.fightz.io');" class="Gamebutton" src="img/fightzio.png?v=2.11" width="210" height="126" />
+				<div style="margin: 5px">Fightz.io</div>
+			</div>
+			<div class="thumbDiv">
+				<img style="cursor: pointer" onclick="openGame('snipeyio');" class="Gamebutton" src="img/playemio.png?v=2.11" width="210" height="126" />
+				<div style="margin: 5px">Snipey.io</div>
+				<!--<div class="onlineDisplay">200 Online</div>-->
+			</div>
+			<!--<h2><span id="moreWorldsButton" onclick="openMoreWorlds()" style="cursor:pointer;font-size:18px;text-decoration:underline">(See All Servers)</span></h2>-->
+			<!--
+			<div class="thumbDiv">
+				<img style="cursor: pointer" onclick="openGame('https://na-2.speedz.io');" class="Gamebutton" src="img/speedzio.png?v=1.11" width="210" height="126" />
+				<div style="margin: 5px">Speedz.io</div>
+			</div>
+			-->
+			<div class="thumbDiv">
+				<img style="cursor: pointer" onclick="openGame('http://circleapp.org');" class="Gamebutton" src="img/partyroom.png" width="210" height="126" />
+				<div style="margin: 5px">Party Room</div>
+			</div>
+			
+			
+			<h2>Other Games</h2>
+			<div class="thumbDiv">
+				<img style="cursor: pointer" onclick="openGame('https://na.gunwars.io');" class="Gamebutton" src="img/gunwarsio.png?v=2.21" width="210" height="126" />
+				<div style="margin: 5px">GunWars.io</div>
+			</div>
+			<div class="thumbDiv">
+				<img style="cursor: pointer" onclick="openGame('https://na.throwz.io');" class="Gamebutton" src="img/throwzio.png" width="210" height="126" />
+				<div style="margin: 5px">Throwz.io</div>
+			</div>
+			<div class="thumbDiv">
+				<img style="cursor: pointer" onclick="openGame('http://blastz.io/?by=playemio');" class="Gamebutton" src="img/blastzio.png" width="210" height="126" />
+				<div style="margin: 5px">Blastz.io</div>
+			</div>
+			<div class="thumbDiv">
+				<img style="cursor: pointer" onclick="openGame('http://fishz.io/?by=playemio');" class="Gamebutton" src="img/fishzio.png" width="210" height="126" />
+				<div style="margin: 5px">Fishz.io</div>
+			</div>
+			<!--
+			<div class="thumbDiv">
+				<img style="cursor: pointer" onclick="openGame('https://go-4.swordz.io');" class="Gamebutton" src="img/swordzio.png?v=1.2" width="210" height="126" />
+				<div style="margin: 5px">Chat & Build .io</div>
+			</div>
+			-->
+			
+			
+			
+			
+			
+			<style>
+				table {
+				  font-family: arial, sans-serif;
+				  border-collapse: collapse;
+				  width: 400px;
+				  background-color: #1E1E1E;
+				}
+
+				td, th {
+				  border: 0px solid #1E1E1E;
+				  text-align: left;
+				  padding: 8px;
+				  font-size:12px;
+				}
+
+				
+			</style>
+			<div style="padding:30px"></div>
+		</div>
+	</center>
+</div>
+
+<div style="position: fixed; bottom: 15px; left: 15px">
+    <a href="https://forms.gle/FdrCQZUTE78t7cht8" target="_blank">Suggestions</a>
+</div>
+
+
+<script>
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+ga('create', 'UA-29543980-1', 'auto');
+ga('send', 'pageview');
+
+//if ((/fightz.io/.test(document.referrer)) || (/shootz.io/.test(document.referrer)) || (/gunwars.io/.test(document.referrer)))
+//	self.location = "http://throwz.io/?by=newMode"; //http://fightz.io/?by=newMode
+
+var pressRandom = 0;
+var randomGame = function(){
+	var randomNumber = Math.random();
+	
+	if (pressRandom == 0){
+		pressRandom = 1;
+		
+		openGame('http://swordz.io/?by=playemio-random','_blank','width=1000,height=700');
+		
+			
+		return;
+	}
+	
+	if (randomNumber < 1/3)
+		openGame('http://na.throwz.io/?by=playemio-random','_blank','width=1000,height=700');
+	else if (randomNumber < 2/3)
+		openGame('http://na.gunwars.io/?by=playemio-random','_blank','width=1000,height=700');
+	else
+		openGame('http://blastz.io/?by=playemio-random','_blank','width=1000,height=700');
+}
+</script>
+</body>
+</html>
